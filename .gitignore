@@ -1,0 +1,5 @@
+hf_cache/
+nodes_modules/
+venv/
+.env
+*.gguf
